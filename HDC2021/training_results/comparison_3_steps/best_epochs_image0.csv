@@ -1,0 +1,4 @@
+﻿Step,Best MAE Epoch,Best PSNR Epoch,Best SSIM Epoch
+3,8,9,10
+7,1,3,3
+13,7,3,7

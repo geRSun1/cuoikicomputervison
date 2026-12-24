@@ -1,0 +1,16 @@
+# Dữ liệu thô và tệp tải dở
+*.zip
+*.part
+*.tmp
+
+# Tệp cục bộ
+.env
+.env.*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

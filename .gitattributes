@@ -1,0 +1,9 @@
+* text=auto
+*.ipynb text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.pt binary
+*.png binary
+*.zip binary
+HDC2021/**/*.csv -text
+HDC2021/**/samples_v1/*.json -text

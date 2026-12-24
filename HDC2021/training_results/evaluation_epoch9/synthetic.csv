@@ -1,0 +1,76 @@
+step,sample,method,reference,ocr,chars,words,ce,we,MAE,PSNR,SSIM
+1,synthetic,Gốc,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,0.021776646375656128,23.988748930883656,0.9504374588075877
+1,synthetic,Unsharp,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,0.015886276960372925,28.402680292672247,0.9595777235027552
+1,synthetic,Wiener,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,0.04171823710203171,20.711325861223358,0.7553664142674654
+1,synthetic,U-Net,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,0.09364179521799088,15.920217321624566,0.8408586328144548
+1,synthetic,Ảnh rõ,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,,,
+3,synthetic,Gốc,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,0.06829456239938736,16.4903256388418,0.7803303927322282
+3,synthetic,Unsharp,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,0.060243867337703705,17.311992811901003,0.8098822576099038
+3,synthetic,Wiener,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,0.048634693026542664,19.190394830095066,0.8325440707912743
+3,synthetic,U-Net,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,0.1199609786272049,14.02963756766619,0.7682867829281187
+3,synthetic,Ảnh rõ,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,,,
+6,synthetic,Gốc,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rar gouge tetor 04279
+Rover eve: 208 om
+Oety report 1? Octemer 20275",71,13,20,11,0.09656846523284912,14.206122480809213,0.6877932117876999
+6,synthetic,Unsharp,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Ran gouge stator 04279
+Rover teve! 208 om
+Oety report 1? October 2025",71,13,14,9,0.09507416933774948,14.29622469560103,0.6888223693440565
+6,synthetic,Wiener,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Raw gouge station 0429
+Rover level 208 cm
+Dally report 17? October 2025",71,13,6,5,0.09240156412124634,14.474304232417234,0.6936448020346032
+6,synthetic,U-Net,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","§e- 90-37) Vsto .'3
+we ere .S
+Oe, epo” .° 1 tote .C.'5",71,13,50,13,0.14187802374362946,12.68370943263583,0.7126782114854094
+6,synthetic,Ảnh rõ,"Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025","Rain gauge station 0429
+River level 208 cm
+Daily report 17 October 2025",71,13,0,0,,,
